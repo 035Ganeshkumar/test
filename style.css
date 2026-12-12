@@ -1,5 +1,6 @@
 body{
     background:#f002;
+    color: red;
 }
 .drawing {
    --skin:#fcab;
